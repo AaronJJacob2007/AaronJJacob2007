@@ -38,9 +38,25 @@ A guided workshop repository for building a hand-tracking and finger-counting ap
 
 ## Technical skills
 
-**Languages and notebooks:** Python · Jupyter Notebook · TypeScript · JavaScript · Java · C · HTML · CSS · SQL  
-**Frameworks and libraries:** React · FastAPI · OpenCV  
-**Data and tools:** PostgreSQL · Git
+### Languages and notebooks
+
+![Python](https://img.shields.io/badge/Python-0C2359?style=for-the-badge&logo=python&logoColor=F1CE72)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-0C2359?style=for-the-badge&logo=jupyter&logoColor=F1CE72)
+![TypeScript](https://img.shields.io/badge/TypeScript-0C2359?style=for-the-badge&logo=typescript&logoColor=F1CE72)
+![JavaScript](https://img.shields.io/badge/JavaScript-0C2359?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Java](https://img.shields.io/badge/Java-0C2359?style=for-the-badge&logo=openjdk&logoColor=F1CE72)
+![C](https://img.shields.io/badge/C-0C2359?style=for-the-badge&logo=c&logoColor=F1CE72)
+![HTML5](https://img.shields.io/badge/HTML5-0C2359?style=for-the-badge&logo=html5&logoColor=F1CE72)
+![CSS3](https://img.shields.io/badge/CSS3-0C2359?style=for-the-badge&logo=css3&logoColor=1572B6)
+![SQL](https://img.shields.io/badge/SQL-0C2359?style=for-the-badge&logo=postgresql&logoColor=F1CE72)
+
+### Frameworks, libraries and tools
+
+![React](https://img.shields.io/badge/React-0C2359?style=for-the-badge&logo=react&logoColor=F1CE72)
+![FastAPI](https://img.shields.io/badge/FastAPI-0C2359?style=for-the-badge&logo=fastapi&logoColor=F1CE72)
+![OpenCV](https://img.shields.io/badge/OpenCV-0C2359?style=for-the-badge&logo=opencv&logoColor=F1CE72)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0C2359?style=for-the-badge&logo=postgresql&logoColor=F1CE72)
+![Git](https://img.shields.io/badge/Git-0C2359?style=for-the-badge&logo=git&logoColor=F1CE72)
 
 ## GitHub activity
 
