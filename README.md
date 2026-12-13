@@ -38,9 +38,9 @@ A guided workshop repository for building a hand-tracking and finger-counting ap
 
 ## Technical skills
 
-**Languages:** Python · JavaScript · TypeScript · SQL  
-**Frameworks:** React · FastAPI  
-**Tools and libraries:** PostgreSQL · OpenCV · Git
+**Languages and notebooks:** Python · Jupyter Notebook · TypeScript · JavaScript · Java · C · HTML · CSS · SQL  
+**Frameworks and libraries:** React · FastAPI · OpenCV  
+**Data and tools:** PostgreSQL · Git
 
 ## GitHub activity
 
