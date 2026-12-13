@@ -62,7 +62,7 @@ A guided workshop repository for building a hand-tracking and finger-counting ap
 
 <div align="center">
 
-![GitHub statistics](https://github-stats-extended.vercel.app/api?username=AaronJJacob2007&show_icons=true&hide_rank=true&hide=stars,prs,issues,contribs&title_color=F1CE72&text_color=FFFFFF&icon_color=F1CE72&bg_color=0C2359&border_color=C89C3C)
+![GitHub statistics](https://github-stats-extended.vercel.app/api?username=AaronJJacob2007&show_icons=true&hide_rank=true&hide=stars,prs,issues&title_color=F1CE72&text_color=FFFFFF&icon_color=F1CE72&bg_color=0C2359&border_color=C89C3C)
 ![Most used languages](https://github-stats-extended.vercel.app/api/top-langs/?username=AaronJJacob2007&layout=compact&title_color=F1CE72&text_color=FFFFFF&bg_color=0C2359&border_color=C89C3C)
 
 </div>
